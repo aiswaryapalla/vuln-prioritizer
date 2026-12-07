@@ -1,0 +1,24 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -v
+      - name: Example run on fixtures (offline)
+        run: |
+          python -m vulnprio.cli tests/fixtures/sample.nessus tests/fixtures/trivy.json \
+            --kev-file tests/fixtures/kev.json --epss-file tests/fixtures/epss.json \
+            --assets tests/fixtures/assets.csv --ticket P1 --dry-run
