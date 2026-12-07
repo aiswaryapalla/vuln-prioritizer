@@ -1,0 +1,17 @@
+{
+  "ArtifactName": "notes-api:latest",
+  "ArtifactType": "container_image",
+  "Results": [
+    {
+      "Target": "Python (python-pkg)",
+      "Vulnerabilities": [
+        {"VulnerabilityID": "CVE-2023-30861", "PkgName": "Flask", "InstalledVersion": "2.2.2", "FixedVersion": "2.2.5",
+         "Severity": "HIGH", "Title": "Flask: session cookie disclosure with caching proxy", "CVSS": {"nvd": {"V3Score": 7.5}}},
+        {"VulnerabilityID": "CVE-2023-25577", "PkgName": "Werkzeug", "InstalledVersion": "2.2.2", "FixedVersion": "2.2.3",
+         "Severity": "HIGH", "Title": "Werkzeug: multipart form parsing DoS", "CVSS": {"nvd": {"V3Score": 7.5}}},
+        {"VulnerabilityID": "CVE-2023-32681", "PkgName": "requests", "InstalledVersion": "2.25.1", "FixedVersion": "2.31.0",
+         "Severity": "MEDIUM", "Title": "requests: Proxy-Authorization header leak on redirect", "CVSS": {"nvd": {"V3Score": 6.1}}}
+      ]
+    }
+  ]
+}

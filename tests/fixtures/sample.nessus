@@ -1,0 +1,33 @@
+<?xml version="1.0" ?>
+<!-- Sample scan for tests. Hosts are fictional. -->
+<NessusClientData_v2>
+  <Report name="sample">
+    <ReportHost name="10.0.1.15">
+      <ReportItem port="443" protocol="tcp" severity="4" pluginID="156860" pluginName="Apache Log4j RCE (Log4Shell)">
+        <cve>CVE-2021-44228</cve>
+        <cvss3_base_score>10.0</cvss3_base_score>
+        <solution>Upgrade Log4j to 2.17.1 or later.</solution>
+      </ReportItem>
+      <ReportItem port="443" protocol="tcp" severity="3" pluginID="42873" pluginName="SSL Medium Strength Cipher Suites (SWEET32)">
+        <cve>CVE-2016-2183</cve>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <solution>Disable 3DES cipher suites.</solution>
+      </ReportItem>
+      <ReportItem port="0" protocol="tcp" severity="0" pluginID="19506" pluginName="Nessus Scan Information" />
+    </ReportHost>
+    <ReportHost name="10.0.2.40">
+      <ReportItem port="443" protocol="tcp" severity="3" pluginID="183390" pluginName="HTTP/2 Rapid Reset DoS">
+        <cve>CVE-2023-44487</cve>
+        <cvss3_base_score>7.5</cvss3_base_score>
+        <solution>Apply the vendor patch.</solution>
+      </ReportItem>
+      <ReportItem port="443" protocol="tcp" severity="3" pluginID="183390" pluginName="HTTP/2 Rapid Reset DoS">
+        <cve>CVE-2023-44487</cve>
+        <cvss3_base_score>7.5</cvss3_base_score>
+      </ReportItem>
+      <ReportItem port="22" protocol="tcp" severity="2" pluginID="90317" pluginName="SSH Weak Algorithms Supported">
+        <cvss3_base_score>5.3</cvss3_base_score>
+      </ReportItem>
+    </ReportHost>
+  </Report>
+</NessusClientData_v2>

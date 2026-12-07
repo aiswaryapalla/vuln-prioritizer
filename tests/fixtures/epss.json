@@ -1,0 +1,11 @@
+{
+  "note": "Illustrative EPSS values for tests only. Run without --epss-file for live scores.",
+  "data": [
+    {"cve": "CVE-2021-44228", "epss": "0.944"},
+    {"cve": "CVE-2023-44487", "epss": "0.820"},
+    {"cve": "CVE-2016-2183", "epss": "0.004"},
+    {"cve": "CVE-2023-30861", "epss": "0.003"},
+    {"cve": "CVE-2023-25577", "epss": "0.150"},
+    {"cve": "CVE-2023-32681", "epss": "0.020"}
+  ]
+}
